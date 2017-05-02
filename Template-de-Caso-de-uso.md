@@ -10,8 +10,7 @@
 ### Pré Condições
 1. Condição
 1. Condição
-### 
-Fluxo****
+### Fluxo Básico
 1. Fluxo B
 1. Fluxo B
 ### Fluxo Alternativo
