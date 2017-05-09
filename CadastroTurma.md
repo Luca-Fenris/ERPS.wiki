@@ -13,9 +13,14 @@ Efetuar o cadastro de turmas no sistema
 1. Disciplina Cadastrada
 1. Curso Cadastrado
 
-### Fluxo Básico
-1. Fluxo B
-1. Fluxo B
+### Fluxo Principal
+1. Usuário acessa o cadastro de turma
+1. Sistema exibe turmas cadastradas
+1. Usuário seleciona opção incluir
+1. Sistema mostra tela de cadastro(Nome, Turno, Curso, Disciplina)
+1. Usuário preenche campos e clica em salvar
+1. Sistema valida informações de acordo com regras:
+1. Sistema exibe retorno
 
 ### Fluxo Alternativo
 1. Fluxo A
