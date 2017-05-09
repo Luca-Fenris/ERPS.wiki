@@ -14,17 +14,14 @@ Efetuar o cadastro de turmas no sistema
 1. Curso Cadastrado
 
 ### Fluxo Básico
-**Fluxo**
 1. Fluxo B
 1. Fluxo B
 
 ### Fluxo Alternativo
-**Fluxo**
 1. Fluxo A
 1. Fluxo A
 
 ### Estrutura de Dados
-**Estrutura**
 1. Nome
 1. Turno
 1. Curso
