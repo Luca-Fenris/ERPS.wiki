@@ -4,10 +4,10 @@
 Cadastro de Alunos
 
 ### Descrição
-Efetuar o cadastro de alunos no sistema
+Efetuar o cadastro de alunos 
 
 ### Atores
-1. Funcionário Secretaria
+1. Secretaria
 
 ### Pré Condições
 1. Possuir Curso Cadastrado
