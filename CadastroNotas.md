@@ -25,10 +25,6 @@ Efetuar o cadastro de notas dos alunos
 1. Sistema valida informações de acordo com regras:
 1. Sistema exibe retorno
 
-### Fluxo Alternativo
-1. Fluxo A
-1. Fluxo A
-
 ### Estrutura de Dados
 1. Aluno
 1. Nota
