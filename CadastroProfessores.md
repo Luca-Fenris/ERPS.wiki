@@ -7,7 +7,7 @@ Cadastro de Professores
 Efetuar o cadastro de professores no sistema
 
 ### Atores
-1. Funcionário Secretaria
+1. Secretaria
 
 ### Pré Condições
 1. Disciplina Cadastrada
