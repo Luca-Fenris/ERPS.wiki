@@ -4,10 +4,10 @@
 Cadastro de Turma
 
 ### Descrição
-Efetuar o cadastro de turmas no sistema
+Efetuar o cadastro de turmas
 
 ### Atores
-1. Funcionário Secretaria
+1. Secretaria
 
 ### Pré Condições
 1. Disciplina Cadastrada
@@ -33,8 +33,6 @@ Efetuar o cadastro de turmas no sistema
 1. Disciplina
 
 ### Regras de Negócio
-**RN1** Validar o nome da turma
-O sistema deve possuir somente um nome de turma, não podendo ter nomes repetidos
 
-**RN2** Validar cadastro da turma
+**RN1** Validar cadastro da turma
 O sistema deve validar cadastros iguais, não podendo ter turmas iguais
