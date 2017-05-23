@@ -21,10 +21,6 @@ Efetuar o cadastro de disciplinas no sistema
 1. Sistema valida informações de acordo com regras:
 1. Sistema exibe retorno
 
-### Fluxo Alternativo
-1. Fluxo A
-1. Fluxo A
-
 ### Estrutura de Dados
 1. Nome
 1. Curso
