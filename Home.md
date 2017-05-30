@@ -1,4 +1,7 @@
 # Sistema Acadêmico 
+
+## CADASTRO
+
 [CadastroAluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
 
 [CadastroDisciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
