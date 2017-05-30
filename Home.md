@@ -1,6 +1,6 @@
 # Sistema Acadêmico 
 
-## CADASTRO
+### CADASTRO
 
 [CadastroAluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
 
