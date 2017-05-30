@@ -14,7 +14,7 @@
 
 [CadastroTurma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
 
-## ACADÊMICOS 
+### ACADÊMICOS 
 
 [Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
 
@@ -30,7 +30,7 @@
 
 [Agendar Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/)
 
-## FINANCEIRO
+### FINANCEIRO
 
 [Gerar Mensalidade](https://github.com/Luca-Fenris/ERPS/wiki/)
 
@@ -42,7 +42,7 @@
 
 [Consolidar Extrato Bancário](https://github.com/Luca-Fenris/ERPS/wiki/)
 
-[Efetuar Pagamento de Mensalidade]https://github.com/Luca-Fenris/ERPS/wiki/)
+[Efetuar Pagamento de Mensalidade](https://github.com/Luca-Fenris/ERPS/wiki/)
 
 [Imprimir Recibo de Pagamento](https://github.com/Luca-Fenris/ERPS/wiki/i)
 
@@ -50,7 +50,7 @@
 
 [Consultar Extrato Financeiro](https://github.com/Luca-Fenris/ERPS/wiki/)
 
-## RELATÓRIOS
+### RELATÓRIOS
 
 [Ficha Acadêmica do Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
 
