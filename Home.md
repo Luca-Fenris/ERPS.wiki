@@ -2,17 +2,17 @@
 
 ### CADASTRO
 
-[CadastroAluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
+[Cadastro Aluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
 
-[CadastroDisciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
+[Cadastro Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
 
-[CadastroNota](https://github.com/Luca-Fenris/ERPS/wiki/CadastroNotas)
+[Cadastro Nota](https://github.com/Luca-Fenris/ERPS/wiki/CadastroNotas)
 
-[CadastroProfessor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
+[Cadastro Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
 
-[CadastroResponsavel](https://github.com/Luca-Fenris/ERPS/wiki/CadastroResponsaveis)
+[Cadastro Responsavel](https://github.com/Luca-Fenris/ERPS/wiki/CadastroResponsaveis)
 
-[CadastroTurma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
+[Cadastro Turma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
 
 ### ACADÊMICOS 
 
