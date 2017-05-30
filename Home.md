@@ -1,19 +1,5 @@
 # Sistema Acadêmico 
 
-### CADASTRO
-
-[Cadastro Aluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
-
-[Cadastro Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
-
-[Cadastro Nota](https://github.com/Luca-Fenris/ERPS/wiki/CadastroNotas)
-
-[Cadastro Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
-
-[Cadastro Responsavel](https://github.com/Luca-Fenris/ERPS/wiki/CadastroResponsaveis)
-
-[Cadastro Turma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
-
 ### ACADÊMICOS 
 
 [Agendar Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/)
@@ -29,6 +15,20 @@
 [Lançar Notas de Trabalhos](https://github.com/Luca-Fenris/ERPS/wiki/)
 
 [Transferir Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
+
+### CADASTRO
+
+[Cadastro Aluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
+
+[Cadastro Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
+
+[Cadastro Nota](https://github.com/Luca-Fenris/ERPS/wiki/CadastroNotas)
+
+[Cadastro Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
+
+[Cadastro Responsavel](https://github.com/Luca-Fenris/ERPS/wiki/CadastroResponsaveis)
+
+[Cadastro Turma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
 
 ### FINANCEIRO
 
