@@ -10,7 +10,8 @@ Efetua a inclusão do aluno em uma turma.
 1. Secretaria
 
 ### Pré Condições
-
+* [CadastroAluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
+* [CadastroTurma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
 
 ### Fluxo Principal
 1. Usuário acessa a tela de enturmação
