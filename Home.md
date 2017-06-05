@@ -6,7 +6,7 @@
 
 [Consultar Agenda de Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/) 
 
-[Consultar Notas](https://github.com/Luca-Fenris/ERPS/wiki/)
+[Consultar Notas](https://github.com/Luca-Fenris/ERPS/wiki/Visualiza%C3%A7%C3%A3odeNotas)
 
 [Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
 
