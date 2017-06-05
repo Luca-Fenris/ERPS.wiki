@@ -8,6 +8,7 @@ Acessar notas
 
 ### Atores
 1. Aluno
+1. Professores
 
 ### Pré Condições
 1. Estar Cadastrado como aluno
