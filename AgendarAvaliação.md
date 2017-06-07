@@ -12,15 +12,15 @@ Agendar avaliações das turmas e disciplinas
 
 ### Pré Condições
 
- [Cadastrar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
+[Cadastrar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/CadastroAlunos)
 
- [Cadastrar Turma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
+[Cadastrar Turma](https://github.com/Luca-Fenris/ERPS/wiki/CadastroTurma)
 
- [Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/EnturmarAluno)
+[Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/EnturmarAluno)
 
- [Cadastrar Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
+[Cadastrar Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
   
- [Cadastrar Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
+[Cadastrar Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
 
 
 ### Fluxo Principal
