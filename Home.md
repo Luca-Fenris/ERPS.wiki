@@ -2,19 +2,17 @@
 
 ### ACADÊMICOS 
 
-[Agendar Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/)
+[Agendar Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/AgendarAvalia%C3%A7%C3%A3o)
 
-[Consultar Agenda de Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/) 
+[Consultar Agenda de Avaliações](https://github.com/Luca-Fenris/ERPS/wiki/ConsultarAvalia%C3%A7%C3%A3o) 
 
-[Consultar Notas](https://github.com/Luca-Fenris/ERPS/wiki/Visualiza%C3%A7%C3%A3odeNotas)
+[Consultar Notas](https://github.com/Luca-Fenris/ERPS/wiki/ConsultarNotas)
 
-[Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
+[Enturmar Aluno](https://github.com/Luca-Fenris/ERPS/wiki/EnturmarAluno)
 
-[Lançar Notas de Avaliação](https://github.com/Luca-Fenris/ERPS/wiki/)
+[Lançar Notas](https://github.com/Luca-Fenris/ERPS/wiki/Lan%C3%A7arNotas)
 
-[Lançar Notas de Trabalhos](https://github.com/Luca-Fenris/ERPS/wiki/)
-
-[Transferir Aluno](https://github.com/Luca-Fenris/ERPS/wiki/)
+[Transferir Aluno](https://github.com/Luca-Fenris/ERPS/wiki/TransferirAlunos)
 
 ### CADASTRO
 
