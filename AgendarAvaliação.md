@@ -20,7 +20,7 @@ Agendar avaliações das turmas e disciplinas
 
  [Cadastrar Disciplina](https://github.com/Luca-Fenris/ERPS/wiki/CadastroDisciplinas)
   
- [Cadastrar Professor] (https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
+ [Cadastrar Professor](https://github.com/Luca-Fenris/ERPS/wiki/CadastroProfessores)
 
 
 ### Fluxo Principal
