@@ -51,6 +51,6 @@ Lançamento
 
 ### Regras de Negócio
 
-**RN1**Sistema deve consultar se o aluno está ativo
+**RN1** Sistema deve consultar se o aluno está ativo
 
-**RN2**Se o aluno não estiver ativo, as notas não serão lançadas
+**RN2** Se o aluno não estiver ativo, as notas não serão lançadas
